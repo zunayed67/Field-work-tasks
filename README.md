@@ -25,7 +25,7 @@ If you need only one task (for example, `Task-3`), you don't need to download th
 git clone --filter=blob:none --no-checkout <YOUR_REPO_URL>
 ```
 
-Replace `<YOUR_REPO_URL>` with the actual GitHub repository URL.
+Replace https://github.com/zunayed67/Field-work-tasks.git with the actual GitHub repository URL.
 
 ### Step 2: Navigate into the repository
 
