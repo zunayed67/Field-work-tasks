@@ -22,7 +22,7 @@ If you need only one task (for example, `Task-3`), you don't need to download th
 ### Step 1: Clone the repository without checking out all files
 
 ```bash
-git clone --filter=blob:none --no-checkout <YOUR_REPO_URL>
+git clone --filter=blob:none --no-checkout https://github.com/zunayed67/Field-work-tasks.git
 ```
 
 Replace https://github.com/zunayed67/Field-work-tasks.git with the actual GitHub repository URL.
